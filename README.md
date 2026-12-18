@@ -62,6 +62,5 @@ O painel administrativo utiliza autenticação por meio do `.htaccess`, configur
 - MariaDB
 - HTML
 - CSS
-- Bootstrap (caso utilizado no frontend)
 
 
